@@ -1,0 +1,12 @@
+{
+  "Variáveis e Tipos (Python)": "Variáveis são nomes que referenciam valores em memória. Em Python o tipo é dinâmico: um mesmo nome pode referenciar inteiros, floats, strings, listas, etc. Boas práticas: usar nomes descritivos e snake_case. Exemplos de tipos: int, float, str, bool, list, dict, tuple.",
+  "Funções (Python)": "Funções encapsulam um bloco reutilizável de código. São definidas com def nome(parâmetros): e podem retornar valores com return. Boas práticas: pequena responsabilidade, nomes verbais, docstring.",
+  "Estruturas de Dados": "Estruturas de dados organizam informações para acesso/atualização eficientes. Comuns: lista (array), fila (queue), pilha (stack), conjunto (set), dicionário/mapa (hash map), árvore e grafo. Escolha impacta a complexidade.",
+  "Complexidade Big-O": "Big-O descreve o crescimento do tempo/memória conforme o tamanho da entrada n. Exemplos: O(1), O(log n), O(n), O(n log n), O(n^2). Útil para comparar algoritmos e prever escalabilidade.",
+  "POO (Conceitos)": "Programação Orientada a Objetos organiza software em objetos com estado e comportamento. Conceitos: encapsulamento, herança, polimorfismo e abstração. Ajuda a modelar domínios complexos e reutilizar código.",
+  "HTTP e REST": "HTTP é o protocolo da Web (métodos GET, POST, PUT, DELETE, etc.). REST é um estilo arquitetural para APIs com recursos e representações. Boas práticas: endpoints claros, verbos corretos, códigos de status, idempotência.",
+  "Git (Básico)": "Git é um sistema de controle de versão distribuído. Fluxo comum: git init/clone, criar branch, commit, push, pull/merge. Commits pequenos e mensagens claras ajudam no histórico.",
+  "SQL (JOINs)": "JOIN combina linhas de duas tabelas por uma coluna relacionada. Tipos: INNER (interseção), LEFT (tudo da esquerda), RIGHT (tudo da direita), FULL (união). Filtre com ON e WHERE.",
+  "JavaScript Assíncrono": "JS usa event loop. Promises representam operações futuras; async/await simplifica o encadeamento. Trate erros com try/catch. Evite bloquear a thread única do JS.",
+  "Ambiente Python (venv)": "Ambientes virtuais isolam dependências por projeto. Use python -m venv .venv e ative. Depois pip install libs sem sujar o sistema global."
+}
